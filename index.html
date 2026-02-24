@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>RideX Rentals India</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#f48c25",
+                        "primary-dark": "#d67311",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#1a1612", // Slightly adjusted for better contrast
+                        "surface-dark": "#26201a",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        display: ["Plus Jakarta Sans", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        lg: "1rem",
+                        xl: "1.5rem",
+                        "2xl": "2rem",
+                        full: "9999px",
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col antialiased selection:bg-primary selection:text-white">
+    <!-- Navigation -->
+    <header
+        class="fixed top-0 left-0 right-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <div
+                            class="size-10 bg-gradient-to-br from-primary to-orange-600 rounded-lg flex items-center justify-center text-white shadow-lg shadow-orange-500/20">
+                            <span class="material-symbols-outlined">directions_car</span>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight">RideX<span class="text-primary">.in</span></span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="booking.html">Vehicles</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="locations.html">Locations</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="offers.html">Offers</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="support.html">Support</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <button class="hidden sm:flex text-sm font-bold hover:text-primary transition-colors">Sign
+                        In</button>
+                    <button
+                        class="h-10 px-6 bg-primary hover:bg-primary-dark text-white text-sm font-bold rounded-full transition-all shadow-lg shadow-primary/25">
+                        Register
+                    </button>
+                    <button class="md:hidden p-2 text-slate-500 hover:text-white">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow pt-20">
+        <!-- Hero Section -->
+        <section class="relative min-h-[600px] flex items-center justify-center px-4 py-20 overflow-hidden">
+            <!-- Background Image with Overlay -->
+            <div class="absolute inset-0 z-0">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-background-dark/40 z-10">
+                </div>
+                <img alt="Mumbai skyline at night with city lights" class="w-full h-full object-cover object-center"
+                    data-alt="Mumbai skyline at night" data-location="Mumbai"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBik6Oz32nuQfcO5pFOBIB0eui1IqMZ7sRyX91GKNjmxH3G7-fgaNa4H16CxDc6IfaJZqVcK4MC_YPXXtY_CnkWn6ktePwFpzhhTivK8_wHrreRmiIj408QjHpUWp8af5CfKksFoCAjY3JJhgjEhRiKU72ox-ZrbgwZGMOt_24PCCnmLnCsad18e-tH1UV8kSmdbIfU7CSdJV03mu7VWncz26FztwHu_zdRVz_ahXpPDop1mXJPvje8T6ntVD6Q4daDKc4X2ZiiYM0" />
+            </div>
+            <div class="relative z-20 w-full max-w-7xl mx-auto flex flex-col items-center text-center gap-8">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm border border-white/10 text-xs font-medium text-orange-200">
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                    </span>
+                    India's #1 Self-Drive Service
+                </div>
+                <h1
+                    class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-tight max-w-4xl">
+                    Drive Your Freedom <br />
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">Across
+                        India</span>
+                </h1>
+                <p class="text-slate-300 text-lg md:text-xl max-w-2xl mx-auto">
+                    Premium self-drive cars and bikes at unbeatable prices. From the streets of Mumbai to the mountains
+                    of Ladakh.
+                </p>
+                <!-- Search Widget -->
+                <div
+                    class="w-full max-w-4xl mt-8 bg-surface-dark/80 backdrop-blur-xl border border-white/10 p-4 rounded-2xl shadow-2xl shadow-black/50">
+                    <form class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                        <div class="md:col-span-1 relative group">
+                            <div
+                                class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400 group-focus-within:text-primary transition-colors">
+                                <span class="material-symbols-outlined">location_on</span>
+                            </div>
+                            <input
+                                class="w-full bg-black/20 border border-white/10 rounded-lg py-3 pl-10 pr-4 text-white placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                                placeholder="Pickup Location" type="text" />
+                        </div>
+                        <div class="md:col-span-1 relative group">
+                            <div
+                                class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400 group-focus-within:text-primary transition-colors">
+                                <span class="material-symbols-outlined">calendar_month</span>
+                            </div>
+                            <input
+                                class="w-full bg-black/20 border border-white/10 rounded-lg py-3 pl-10 pr-4 text-white placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                                placeholder="Pickup Date" type="text" />
+                        </div>
+                        <div class="md:col-span-1 relative group">
+                            <div
+                                class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400 group-focus-within:text-primary transition-colors">
+                                <span class="material-symbols-outlined">directions_car</span>
+                            </div>
+                            <select
+                                class="w-full bg-black/20 border border-white/10 rounded-lg py-3 pl-10 pr-4 text-white placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary appearance-none cursor-pointer transition-all">
+                                <option class="bg-surface-dark text-slate-300">Any Vehicle</option>
+                                <option class="bg-surface-dark text-slate-300">SUV</option>
+                                <option class="bg-surface-dark text-slate-300">Sedan</option>
+                                <option class="bg-surface-dark text-slate-300">Bike</option>
+                            </select>
+                        </div>
+                        <div class="md:col-span-1">
+                            <button
+                                class="w-full h-full bg-primary hover:bg-primary-dark text-white font-bold py-3 px-6 rounded-lg transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2"
+                                type="button">
+                                <span class="material-symbols-outlined">search</span>
+                                Find Ride
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Why Choose Us -->
+        <section class="py-20 bg-background-light dark:bg-background-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose RideX?</h2>
+                    <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Experience the most reliable
+                        self-drive service designed for Indian roads.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Feature 1 -->
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/5 group">
+                        <div
+                            class="size-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-3xl">verified_user</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Safe &amp; Sanitized</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Every vehicle is thoroughly sanitized
+                            before delivery for your safety.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/5 group">
+                        <div
+                            class="size-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-3xl">support_agent</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">24/7 Assistance</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Roadside assistance anywhere in India,
+                            anytime you need help.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/5 group">
+                        <div
+                            class="size-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-3xl">no_crash</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Damage Protection</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Comprehensive insurance coverage so you
+                            can drive worry-free.</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/5 group">
+                        <div
+                            class="size-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-3xl">currency_rupee</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Transparent Pricing</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">No hidden charges. What you see is exactly
+                            what you pay.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Featured Fleet -->
+        <section class="py-20 bg-slate-100 dark:bg-[#15120e]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-2">Featured Fleet</h2>
+                        <p class="text-slate-600 dark:text-slate-400">Top-rated vehicles for your next adventure</p>
+                    </div>
+                    <a class="text-primary font-bold hover:text-primary-dark flex items-center gap-1 transition-colors"
+                        href="#">
+                        View All Vehicles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Vehicle Card 1 -->
+                    <div
+                        class="bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+                        <div class="relative h-64 overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10 opacity-60">
+                            </div>
+                            <span
+                                class="absolute top-4 right-4 z-20 bg-white/20 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">SUV</span>
+                            <img alt="Mahindra Thar black suv front view"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Mahindra Thar SUV"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXL22b-NDDYb3dZm1jXwOlYIkrHih8dHbHbVTraFpf39yjPHFnxaL2SyFklLWQg8oTlP_SksD0fvKXg37kQoWblNwk8CCBwAPMMHz2VEK4yiKWTG1peFVA4E0Q_kE2Al8EBJF5aycQ9FE7XMtUaqTfuFXS7hju1rsjo3wq-0iIa7rznbWSx2JLIQRtwg_8gzwtsIFds1aDf7PuMvgcUVrGNwe1FaS2mnh1kC1uzi4BfK_ocFXokldiSSiIiGAxBRSG4q442Q7rtf4" />
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <div>
+                                    <h3 class="text-xl font-bold">Mahindra Thar 4x4</h3>
+                                    <div class="flex items-center gap-1 text-primary mt-1">
+                                        <span class="material-symbols-outlined text-sm">star</span>
+                                        <span class="text-sm font-medium">4.9 (120 trips)</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">Daily from</p>
+                                    <p class="text-xl font-bold text-primary">₹4,500</p>
+                                </div>
+                            </div>
+                            <div
+                                class="grid grid-cols-2 gap-y-3 gap-x-2 mb-6 text-sm text-slate-600 dark:text-slate-400">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">local_gas_station</span>
+                                    Diesel
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">settings</span> Automatic
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">person</span> 4 Seats
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">speed</span> 155 km/h
+                                </div>
+                            </div>
+                            <button
+                                class="w-full py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                Rent Now
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Vehicle Card 2 -->
+                    <div
+                        class="bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+                        <div class="relative h-64 overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10 opacity-60">
+                            </div>
+                            <span
+                                class="absolute top-4 right-4 z-20 bg-white/20 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">Bike</span>
+                            <img alt="Royal Enfield bike parked on road"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Royal Enfield Himalayan Bike"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuASdngji6WNW_xbnc8RrMq0PMKZdfl1YHukXsj1oVfCNCb7KAB8KDdHiH9WhiaPzk6MlcYs_rDMojEZ7dxuVAFRK6IwJ40PQdA72fST40JI8IXaVlFUxL7bcTai4gEn8q_PIsdAP2VVsuHtHb8DedDj_TJ-3K0oQaaRi6VUv8C2vwS3uMozBau80gsJ9OcBER-wlOpNLr9h2UJ_ifkfRcEMpoGk1Z4jcnR5qFViyIS8kDEORl8wupnrmj45U1xbqowjUfw4edrkswA" />
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <div>
+                                    <h3 class="text-xl font-bold">RE Himalayan</h3>
+                                    <div class="flex items-center gap-1 text-primary mt-1">
+                                        <span class="material-symbols-outlined text-sm">star</span>
+                                        <span class="text-sm font-medium">4.8 (340 trips)</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">Daily from</p>
+                                    <p class="text-xl font-bold text-primary">₹1,200</p>
+                                </div>
+                            </div>
+                            <div
+                                class="grid grid-cols-2 gap-y-3 gap-x-2 mb-6 text-sm text-slate-600 dark:text-slate-400">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">local_gas_station</span>
+                                    Petrol
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">settings</span> Manual
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">person</span> 2 Seats
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">terrain</span> Off-Road
+                                </div>
+                            </div>
+                            <button
+                                class="w-full py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                Rent Now
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Vehicle Card 3 -->
+                    <div
+                        class="bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+                        <div class="relative h-64 overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10 opacity-60">
+                            </div>
+                            <span
+                                class="absolute top-4 right-4 z-20 bg-white/20 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">Crossover</span>
+                            <img alt="White Hyundai Creta car front view"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Hyundai Creta SUV"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQrGX8TY9pZhcY4OM22NBzrKNNYKdK_ZpH9jki4phrlsMHvvwI1J7WpI9V6rF3yxLtPr51Sa05Xc5osxPsThOw2tdq-E777NZJXfrZt1CCG9Mjg5bp7J73p2tKHJDEbHcA-lItVS6nd5Drn-DDJiXb2UB_gi8KE9bGStYlTYwFxZJMsrFOE8r4Vl113X__6pCMh0nDThQ0lc9qbZenoKQ6fiPZq2LnduoE9yDEh78UYkrmw7RAJLoYUgeWrYLlUnnS9yhn_WVFzCs" />
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <div>
+                                    <h3 class="text-xl font-bold">Hyundai Creta</h3>
+                                    <div class="flex items-center gap-1 text-primary mt-1">
+                                        <span class="material-symbols-outlined text-sm">star</span>
+                                        <span class="text-sm font-medium">4.7 (85 trips)</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">Daily from</p>
+                                    <p class="text-xl font-bold text-primary">₹3,200</p>
+                                </div>
+                            </div>
+                            <div
+                                class="grid grid-cols-2 gap-y-3 gap-x-2 mb-6 text-sm text-slate-600 dark:text-slate-400">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">local_gas_station</span>
+                                    Petrol
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">settings</span> Automatic
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">person</span> 5 Seats
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-lg opacity-70">ac_unit</span> AC
+                                </div>
+                            </div>
+                            <button
+                                class="w-full py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                Rent Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- How It Works -->
+        <section class="py-20 bg-background-light dark:bg-background-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-primary/20 rounded-full blur-3xl opacity-30"></div>
+                        <img alt="Hands holding car steering wheel driving"
+                            class="relative rounded-3xl shadow-2xl border border-white/10 w-full"
+                            data-alt="Person driving a car"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEQ72kQRKsrA1IW-VTrbrDd4LiuWmwQs0oDCfnSeMtPdYySk6G2Xt9Fx0C7grasR8hBOZjjy2905VoveEmN3iJyy-83kgakPzjD6e2VMyww6jK2wOau-ZVPQ-aJ94fC2hbQcSAcDchA8cHrcXNAhQB9xnXygqKCLA5Cv-e5u7rNKRpwr2Twcs8OZAGu1nSj1Eo1cT-1TbY7e92eep7ksRTy-6m-FUdDXOu_j7h5Yrx67O6qKsR0Dy780FCmtkcW7IpiWqw8aFgjUg" />
+                    </div>
+                    <div class="space-y-12">
+                        <div>
+                            <h2 class="text-3xl md:text-4xl font-bold mb-4">How It Works</h2>
+                            <p class="text-slate-600 dark:text-slate-400">Get on the road in 3 simple steps.</p>
+                        </div>
+                        <div class="space-y-8">
+                            <div class="flex gap-6">
+                                <div
+                                    class="flex-shrink-0 size-12 rounded-full bg-primary text-white flex items-center justify-center font-bold text-xl shadow-lg shadow-primary/30">
+                                    1</div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Book Your Ride</h3>
+                                    <p class="text-slate-600 dark:text-slate-400">Choose from our wide range of cars and
+                                        bikes. Select your dates and pickup location.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <div
+                                    class="flex-shrink-0 size-12 rounded-full bg-surface-dark border border-white/10 text-white flex items-center justify-center font-bold text-xl">
+                                    2</div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Upload Documents</h3>
+                                    <p class="text-slate-600 dark:text-slate-400">Upload your Driving License and ID
+                                        proof securely through our app or website.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <div
+                                    class="flex-shrink-0 size-12 rounded-full bg-surface-dark border border-white/10 text-white flex items-center justify-center font-bold text-xl">
+                                    3</div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Zoom Away</h3>
+                                    <p class="text-slate-600 dark:text-slate-400">Pick up your vehicle from the hub or
+                                        get it delivered to your doorstep. Enjoy the ride!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonials -->
+        <section class="py-20 bg-slate-100 dark:bg-[#15120e]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Loved by Riders</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Review 1 -->
+                    <div
+                        class="bg-white dark:bg-surface-dark p-8 rounded-2xl border border-slate-200 dark:border-white/5 shadow-sm relative">
+                        <span
+                            class="material-symbols-outlined absolute top-6 right-6 text-4xl text-primary/20">format_quote</span>
+                        <div class="flex gap-1 text-primary mb-4">
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 mb-6 italic">"Rented a Thar for my Spiti Valley
+                            trip. The car was in excellent condition and handled the rough terrain perfectly. The
+                            booking process was super smooth."</p>
+                        <div class="flex items-center gap-4">
+                            <img alt="User avatar" class="size-12 rounded-full object-cover" data-alt="Male portrait"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKUhJp5v5qduqL0BnboIdRFNJgHkJg1f4DfVd9qW3Ow0UTCROhXw8mOHBVUcWkTgSt3LgS7LKFX1Ip9nunkgtd_mjX03j1HqFY7MzsDKidVr0eroxjVLeF6erf9DDkghq28PnyBes5OizDMZeZf9iQtydWTyiiANVpee0fiDFGFetb2Mkb-LnIkfZ716I7JOHd2yoNG2a6F-9jIlT2meYyqaZa0AWAzhvLcV-wnpPW7xe6l_LumlSTmy5fjtGrIWiwEvrVDq9DBVc" />
+                            <div>
+                                <h4 class="font-bold">Rahul Verma</h4>
+                                <p class="text-xs text-slate-500">Delhi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div
+                        class="bg-white dark:bg-surface-dark p-8 rounded-2xl border border-slate-200 dark:border-white/5 shadow-sm relative">
+                        <span
+                            class="material-symbols-outlined absolute top-6 right-6 text-4xl text-primary/20">format_quote</span>
+                        <div class="flex gap-1 text-primary mb-4">
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 mb-6 italic">"Best rental service in Bangalore. I
+                            use their bikes for weekend getaways. Very affordable and transparent pricing compared to
+                            others."</p>
+                        <div class="flex items-center gap-4">
+                            <img alt="User avatar" class="size-12 rounded-full object-cover" data-alt="Female portrait"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1ljQF0M0hK3CpInRRA6ytPl4Zop-gO6dz0rq4suy8GoAMqDwMCXTTa20Vb72QVrZ6PYSMCfMTH219NUgblYR_j-5DPnBdUiheNxM3lPmrPoB6w1XGY_phMW5WZEyKBXlLE2GuL-XlBJRsjIZ3qfYsoPDtyySMg3vI-5Mogo0XeBV_-fal2bKNcHCb0hfvgsFxzVgSh62MggyIfjZ4ec0f1pA9Ykp-tet_yakqom--hP1ynQVzuLsAm9W58HBwChuDRm6Bl2J5vIc" />
+                            <div>
+                                <h4 class="font-bold">Priya Sharma</h4>
+                                <p class="text-xs text-slate-500">Bangalore</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div
+                        class="bg-white dark:bg-surface-dark p-8 rounded-2xl border border-slate-200 dark:border-white/5 shadow-sm relative">
+                        <span
+                            class="material-symbols-outlined absolute top-6 right-6 text-4xl text-primary/20">format_quote</span>
+                        <div class="flex gap-1 text-primary mb-4">
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star</span>
+                            <span class="material-symbols-outlined text-lg">star_half</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 mb-6 italic">"Great experience with RideX. The
+                            customer support team was very helpful when I needed to extend my booking last minute.
+                            Highly recommended!"</p>
+                        <div class="flex items-center gap-4">
+                            <img alt="User avatar" class="size-12 rounded-full object-cover" data-alt="Male portrait"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTZEvJF-r3oxkc-n4q6u-1BXTcq4QWTs4kzC9nZVZlBT3jgr7Eg3YejUKJ02TVzXGJTjzEFpBJAYiPNVYKs0MF9-Gl47o3UTMZLRmxXLrs0Vd2TyS-RnFwWBcl5KgZNs8p--DtZEixFSYPVCP3mK8mZAUHq1nK87jw6vXQgTTIO48KaF0FEHH4GFnfq9VYYPX5aRuEWZXYbezQbkLmY_JrlvHvgDfvMqAq5QohGeE27ldiclBKnY9hTCsuKMr2PE5pgic2CBeVQ-4" />
+                            <div>
+                                <h4 class="font-bold">Amit Patel</h4>
+                                <p class="text-xs text-slate-500">Ahmedabad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Banner -->
+        <section class="relative py-24 px-4 overflow-hidden">
+            <div class="absolute inset-0">
+                <div class="absolute inset-0 bg-background-dark/80 z-10"></div>
+                <img alt="Winding mountain road in Ladakh" class="w-full h-full object-cover"
+                    data-alt="Winding mountain road in Ladakh"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPhJQO1PTSMJdI4ab6ceMFjKuRrAOzUrav4g8dR8THFCKzFXJuH9IRKev2R5pstO-7hGbCetM7VarDa2UCdqKO-1BhogK3pqdzOB6WESRaYvjOy1vjJVcFdrf_rBxSoGKQLmDffFMGpBugqBILiE1t0D8ESY-Qu7A1ONOv6ecYzL5DXb_FW3sl0O43knW6uxm0evY7MtDgQDiVF0aXL6W9VFR3j0VaHjB3kj2K7eFjzuiFPrRleojY8QLfAn69KAA1EsOkwPQOnT8" />
+            </div>
+            <div class="relative z-20 max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-black text-white mb-6">Ready for your next Road Trip?</h2>
+                <p class="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl mx-auto">Explore the unseen corners of India
+                    with complete freedom. No caps on kilometers, no hidden fees.</p>
+                <button
+                    class="bg-primary hover:bg-primary-dark text-white text-lg font-bold py-4 px-10 rounded-full transition-all shadow-xl shadow-primary/30 hover:scale-105">
+                    Browse Vehicles
+                </button>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-background-dark border-t border-white/5 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div
+                            class="size-8 bg-gradient-to-br from-primary to-orange-600 rounded flex items-center justify-center text-white">
+                            <span class="material-symbols-outlined text-sm">directions_car</span>
+                        </div>
+                        <span class="text-xl font-bold text-white">RideX<span class="text-primary">.in</span></span>
+                    </div>
+                    <p class="text-slate-400 mb-6">India's premium self-drive car and bike rental service. Empowering
+                        your travel since 2023.</p>
+                    <div class="flex gap-4">
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="text-xs">FB</span>
+                        </a>
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="text-xs">TW</span>
+                        </a>
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="text-xs">IG</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Company</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Support</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="support.html">Help Center</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                            <span>123, Tech Park, Koramangala, Bangalore - 560034</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">phone</span>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">mail</span>
+                            <span>support@ridex.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/5 pt-8 text-center text-slate-500 text-sm">
+                <p>© 2024 RideX Rentals India Pvt Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

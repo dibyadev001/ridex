@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Locations - RideX Rentals India</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#f48c25",
+                        "primary-dark": "#d67311",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#1a1612",
+                        "surface-dark": "#26201a",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        display: ["Plus Jakarta Sans", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        lg: "1rem",
+                        xl: "1.5rem",
+                        "2xl": "2rem",
+                        full: "9999px",
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <header
+        class="fixed top-0 left-0 right-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <div
+                            class="size-10 bg-gradient-to-br from-primary to-orange-600 rounded-lg flex items-center justify-center text-white shadow-lg shadow-orange-500/20">
+                            <span class="material-symbols-outlined">directions_car</span>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight">RideX<span class="text-primary">.in</span></span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="booking.html" class="text-sm font-medium hover:text-primary transition-colors">Vehicles</a>
+                    <a href="locations.html" class="text-sm font-medium text-primary transition-colors">Locations</a>
+                    <a href="offers.html" class="text-sm font-medium hover:text-primary transition-colors">Offers</a>
+                    <a href="support.html" class="text-sm font-medium hover:text-primary transition-colors">Support</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <button class="hidden sm:flex text-sm font-bold hover:text-primary transition-colors">Sign
+                        In</button>
+                    <button
+                        class="h-10 px-6 bg-primary hover:bg-primary-dark text-white text-sm font-bold rounded-full transition-all shadow-lg shadow-primary/25">
+                        Register
+                    </button>
+                    <button class="md:hidden p-2 text-slate-500 hover:text-white">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-28 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Locations</h1>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">We're expanding rapidly. Find a RideX
+                    hub near you and start your journey today.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- City 1 -->
+                <div
+                    class="bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10 opacity-60">
+                        </div>
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBik6Oz32nuQfcO5pFOBIB0eui1IqMZ7sRyX91GKNjmxH3G7-fgaNa4H16CxDc6IfaJZqVcK4MC_YPXXtY_CnkWn6ktePwFpzhhTivK8_wHrreRmiIj408QjHpUWp8af5CfKksFoCAjY3JJhgjEhRiKU72ox-ZrbgwZGMOt_24PCCnmLnCsad18e-tH1UV8kSmdbIfU7CSdJV03mu7VWncz26FztwHu_zdRVz_ahXpPDop1mXJPvje8T6ntVD6Q4daDKc4X2ZiiYM0"
+                            alt="Mumbai"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute bottom-4 left-6 z-20">
+                            <h3 class="text-2xl font-bold text-white mb-1">Mumbai</h3>
+                            <p class="text-slate-300 text-sm flex items-center gap-1"><span
+                                    class="material-symbols-outlined text-sm">store</span> 12 Hubs Available</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <a href="booking.html"
+                            class="w-full py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors flex items-center justify-center gap-2">
+                            Explore Vehicles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- City 2 -->
+                <div
+                    class="bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10 opacity-60">
+                        </div>
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPhJQO1PTSMJdI4ab6ceMFjKuRrAOzUrav4g8dR8THFCKzFXJuH9IRKev2R5pstO-7hGbCetM7VarDa2UCdqKO-1BhogK3pqdzOB6WESRaYvjOy1vjJVcFdrf_rBxSoGKQLmDffFMGpBugqBILiE1t0D8ESY-Qu7A1ONOv6ecYzL5DXb_FW3sl0O43knW6uxm0evY7MtDgQDiVF0aXL6W9VFR3j0VaHjB3kj2K7eFjzuiFPrRleojY8QLfAn69KAA1EsOkwPQOnT8"
+                            alt="Leh/Ladakh"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute bottom-4 left-6 z-20">
+                            <h3 class="text-2xl font-bold text-white mb-1">Leh, Ladakh</h3>
+                            <p class="text-slate-300 text-sm flex items-center gap-1"><span
+                                    class="material-symbols-outlined text-sm">store</span> 2 Hubs Available</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <a href="booking.html"
+                            class="w-full py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors flex items-center justify-center gap-2">
+                            Explore Vehicles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- City 3 -->
+                <div
+                    class="bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+                    <div class="relative h-64 overflow-hidden bg-slate-200 dark:bg-zinc-800">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10 opacity-60">
+                        </div>
+                        <!-- Using a color placeholder as I don't have another city image on hand from previous prompt, mimicking Bangalore -->
+                        <div
+                            class="w-full h-full bg-indigo-900 group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="absolute bottom-4 left-6 z-20">
+                            <h3 class="text-2xl font-bold text-white mb-1">Bangalore</h3>
+                            <p class="text-slate-300 text-sm flex items-center gap-1"><span
+                                    class="material-symbols-outlined text-sm">store</span> 8 Hubs Available</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <a href="booking.html"
+                            class="w-full py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors flex items-center justify-center gap-2">
+                            Explore Vehicles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-background-dark border-t border-white/5 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div
+                            class="size-8 bg-gradient-to-br from-primary to-orange-600 rounded flex items-center justify-center text-white">
+                            <span class="material-symbols-outlined text-sm">directions_car</span>
+                        </div>
+                        <span class="text-xl font-bold text-white">RideX<span class="text-primary">.in</span></span>
+                    </div>
+                    <p class="text-slate-400 mb-6">India's premium self-drive car and bike rental service. Empowering
+                        your travel since 2023.</p>
+                    <div class="flex gap-4">
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="text-xs">FB</span>
+                        </a>
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="text-xs">TW</span>
+                        </a>
+                        <a class="size-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="text-xs">IG</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Company</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Support</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="support.html">Help Center</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                            <span>123, Tech Park, Koramangala, Bangalore - 560034</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">phone</span>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">mail</span>
+                            <span>support@ridex.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/5 pt-8 text-center text-slate-500 text-sm">
+                <p>© 2024 RideX Rentals India Pvt Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
